@@ -10,12 +10,9 @@
 [简体中文](README.md) · **English**
 
 > [!IMPORTANT]
-> **Latest release: Snoopy 2.0 (V2.0.0)**
+> **Latest download: Snoopy 2.1 (build 4)**
 >
-> Version 2.0 fixes black frames, duplicate wipes, and occasional pose jumps between ActiveScene and IdleScene. It also improves IdleScene pacing and sharpness.
->
-> - [Direct download (ZIP, 7.93 GB)](https://mif.de5.net/SnoopyScreenSaver-2.0.zip)—unzip, then double-click `SnoopyScreenSaver.saver` to install it.
-> - [GitHub Release: split download and full release notes](https://github.com/Cyber-Yichen/Snoopy-Saver/releases/tag/V2.0.0)—download the installer ZIP and all four DMG parts. Extract the installer and run it beside all four parts.
+> [Open the download page](https://snoopy-downloads.heyichen626.workers.dev/?lang=en) and complete Cloudflare verification to download the ZIP (10.90 GB). Unzip it and double-click `SnoopyScreenSaver.saver` to install.
 
 Snoopy Saver aims to bring the Snoopy screen saver from tvOS to macOS as completely as possible. It preserves the full-screen animated stories while rebuilding the layered scenes made from backgrounds, characters, visitors, weather effects, and palettes. The next scene is selected using date, time, weather, and recent play history.
 
