@@ -10,9 +10,9 @@
 [简体中文](README.md) · **English**
 
 > [!IMPORTANT]
-> **Latest download: Snoopy 2.1 (build 4)**
+> **Latest download: Snoopy 2.1**
 >
-> [Open the download page](https://snoopy-downloads.heyichen626.workers.dev/?lang=en) and complete Cloudflare verification to download the ZIP (10.90 GB). Unzip it and double-click `SnoopyScreenSaver.saver` to install.
+> [Open the download page](https://mif.de5.net/?lang=en) and complete Cloudflare verification to download the ZIP (10.90 GB). Unzip it and double-click `SnoopyScreenSaver.saver` to install.
 
 Snoopy Saver aims to bring the Snoopy screen saver from tvOS to macOS as completely as possible. It preserves the full-screen animated stories while rebuilding the layered scenes made from backgrounds, characters, visitors, weather effects, and palettes. The next scene is selected using date, time, weather, and recent play history.
 

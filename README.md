@@ -10,9 +10,9 @@
 **简体中文** · [English](README_EN.md)
 
 > [!IMPORTANT]
-> **最新下载：Snoopy 2.1（构建号 4）**
+> **最新下载：Snoopy 2.1**
 >
-> [打开下载页](https://snoopy-downloads.heyichen626.workers.dev/)，完成 Cloudflare 验证后下载 ZIP（10.90 GB）。解压后双击 `SnoopyScreenSaver.saver` 安装。
+> [打开下载页](https://mif.de5.net/)，完成 Cloudflare 验证后下载 ZIP（10.90 GB）。解压后双击 `SnoopyScreenSaver.saver` 安装。
 
 Snoopy Saver 的核心目标，是把 tvOS 中的史努比屏幕保护程序尽可能完整地移植到 macOS：保留全屏动画，也重建由背景、角色、访客、天气效果和调色板共同组成的多图层场景，并按照日期、时间、天气和近期播放记录选择下一段内容。
 
